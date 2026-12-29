@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+evaluate
+rouge-score
+nltk
+accelerate
+py7zr
+tensorboard
+huggingface_hub
